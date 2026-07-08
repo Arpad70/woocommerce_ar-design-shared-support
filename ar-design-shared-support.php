@@ -3,7 +3,7 @@
  * Plugin Name: AR Design Shared Support
  * Plugin URI: https://github.com/Arpad70/woocommerce_ar-design-shared-support
  * Description: Shared runtime classes for AR Design WooCommerce plugins.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Arpád Horák
  * Author URI: https://arpad-horak.cz
  * Developer: Arpád Horák
@@ -23,11 +23,13 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
-define('ARD_SHARED_SUPPORT_VERSION', '1.0.0');
+define('ARD_SHARED_SUPPORT_VERSION', '1.0.1');
 define('ARD_SHARED_SUPPORT_FILE', __FILE__);
 define('ARD_SHARED_SUPPORT_BASENAME', plugin_basename(__FILE__));
 define('ARD_SHARED_SUPPORT_PATH', plugin_dir_path(__FILE__));
 define('ARD_SHARED_SUPPORT_GITHUB_REPOSITORY', 'Arpad70/woocommerce_ar-design-shared-support');
+
+require_once ARD_SHARED_SUPPORT_PATH . 'includes/workflow/OrderStatusCatalog.php';
 
 add_action(
     'plugins_loaded',
